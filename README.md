@@ -4,7 +4,6 @@ Collects local Windows security posture and exports CSV artifacts plus a single 
 [![Language](https://img.shields.io/badge/lang-PowerShell-1f5aa6.svg)]() [![License](https://img.shields.io/badge/license-MIT-green.svg)]() [![Status](https://img.shields.io/badge/status-active-success.svg)]()
 
 # Windows Security Audit Tool (PowerShell)
-Collects local Windows security posture and exports **CSV artifacts** plus a single **HTML summary** report.
 
 ## How to Run
 ```powershell
